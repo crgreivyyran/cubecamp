@@ -1,0 +1,620 @@
+{
+  "OLL": [
+    {
+      "name": "OLL 1",
+      "alg": "R U2 R' R' F R F' U2 R' F R F'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 2",
+      "alg": "f U R U' R' f' F U R U' R' F'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 3",
+      "alg": "U' f R U R' U' f' U' F R U R' U' F'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 4",
+      "alg": "U' f R U R' U' f' U F R U R' U' F'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 5",
+      "alg": "r' U2 R U R' U r",
+      "group": "square"
+    },
+    {
+      "name": "OLL 6",
+      "alg": "r U2 R' U' R U' r'",
+      "group": "square"
+    },
+    {
+      "name": "OLL 7",
+      "alg": "r U R' U R U2 r'",
+      "group": "lightning bolt"
+    },
+    {
+      "name": "OLL 8",
+      "alg": "U2 r' U' R U' R' U2 r",
+      "group": "lightning bolt"
+    },
+    {
+      "name": "OLL 9",
+      "alg": "U R U R' U' R' F R R U R' U' F'",
+      "group": "fish shape"
+    },
+    {
+      "name": "OLL 10",
+      "alg": "R U R' U R' F R F' R U2 R'",
+      "group": "fish shape"
+    },
+    {
+      "name": "OLL 11",
+      "alg": "M R U R' U R U2 R' U M'",
+      "group": "lightning bolt"
+    },
+    {
+      "name": "OLL 12",
+      "alg": "U' M' R' U' R U' R' U2 R U' M",
+      "group": "lightning bolt"
+    },
+    {
+      "name": "OLL 13",
+      "alg": "r U' r' U' r U r' F' U F",
+      "group": "knight shape"
+    },
+    {
+      "name": "OLL 14",
+      "alg": "R' F R U R' F' R F U' F'",
+      "group": "knight shape"
+    },
+    {
+      "name": "OLL 15",
+      "alg": "r' U' r R' U' R U r' U r",
+      "group": "knight shape"
+    },
+    {
+      "name": "OLL 16",
+      "alg": "r U r' R U R' U' r U' r'",
+      "group": "knight shape"
+    },
+    {
+      "name": "OLL 17",
+      "alg": "R U R' U R' F R F' U2 R' F R F'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 18",
+      "alg": "U R U2 R' R' F R F' U2 M' U R U' r'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 19",
+      "alg": "M U R U R' U' M' R' F R F'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 20",
+      "alg": "r U R' U' M2 U R U' R' U' M'",
+      "group": "dot"
+    },
+    {
+      "name": "OLL 21",
+      "alg": "R U R' U R U' R' U R U2 R'",
+      "group": "cross"
+    },
+    {
+      "name": "OLL 22",
+      "alg": "R' U2 R2 U R2 U R2 U2 R'",
+      "group": "cross"
+    },
+    {
+      "name": "OLL 23",
+      "alg": "R2 D R' U2 R D' R' U2 R'",
+      "group": "cross"
+    },
+    {
+      "name": "OLL 24",
+      "alg": "r U R' U' r' F R F'",
+      "group": "cross"
+    },
+    {
+      "name": "OLL 25",
+      "alg": "U F' r U R' U' r' F R",
+      "group": "cross"
+    },
+    {
+      "name": "OLL 26",
+      "alg": "U R U2 R' U' R U' R'",
+      "group": "cross"
+    },
+    {
+      "name": "OLL 27",
+      "alg": "R U R' U R U2 R'",
+      "group": "cross"
+    },
+    {
+      "name": "OLL 28",
+      "alg": "r U R' U' M U R U' R'",
+      "group": "corners oriented"
+    },
+    {
+      "name": "OLL 29",
+      "alg": "U R U R' U' R U' R' F' U' F R U R'",
+      "group": "awkward shape"
+    },
+    {
+      "name": "OLL 30",
+      "alg": "U2 F U R U2 R' U' R U2 R' U' F'",
+      "group": "awkward shape"
+    },
+    {
+      "name": "OLL 31",
+      "alg": "R' U' F U R U' R' F' R",
+      "group": "p shape"
+    },
+    {
+      "name": "OLL 32",
+      "alg": "S R U R' U' R' F R f'",
+      "group": "p shape"
+    },
+    {
+      "name": "OLL 33",
+      "alg": "R U R' U' R' F R F'",
+      "group": "t shape"
+    },
+    {
+      "name": "OLL 34",
+      "alg": "U2 R U R2 U' R' F R U R U' F'",
+      "group": "c shape"
+    },
+    {
+      "name": "OLL 35",
+      "alg": "R U2 R' R' F R F' R U2 R'",
+      "group": "fish shape"
+    },
+    {
+      "name": "OLL 36",
+      "alg": "U2 L' U' L U' L' U L U L F' L' F",
+      "group": "w shape"
+    },
+    {
+      "name": "OLL 37",
+      "alg": "F R U' R' U' R U R' F'",
+      "group": "fish shape"
+    },
+    {
+      "name": "OLL 38",
+      "alg": "R U R' U R U' R' U' R' F R F'",
+      "group": "w shape"
+    },
+    {
+      "name": "OLL 39",
+      "alg": "U L F' L' U' L U F U' L'",
+      "group": "lightning bolt"
+    },
+    {
+      "name": "OLL 40",
+      "alg": "U R' F R U R' U' F' U R",
+      "group": "lightning bolt"
+    },
+    {
+      "name": "OLL 41",
+      "alg": "U2 R U R' U R U2 R' F R U R' U' F'",
+      "group": "awkward shape"
+    },
+    {
+      "name": "OLL 42",
+      "alg": "R' U' R U' R' U2 R F R U R' U' F'",
+      "group": "awkward shape"
+    },
+    {
+      "name": "OLL 43",
+      "alg": "U R' U' F' U F R",
+      "group": "p shape"
+    },
+    {
+      "name": "OLL 44",
+      "alg": "f R U R' U' f'",
+      "group": "p shape"
+    },
+    {
+      "name": "OLL 45",
+      "alg": "F R U R' U' F'",
+      "group": "t shape"
+    },
+    {
+      "name": "OLL 46",
+      "alg": "R' U' R' F R F' U R",
+      "group": "c shape"
+    },
+    {
+      "name": "OLL 47",
+      "alg": "F' L' U' L U L' U' L U F",
+      "group": "l shape"
+    },
+    {
+      "name": "OLL 48",
+      "alg": "F R U R' U' R U R' U' F'",
+      "group": "l shape"
+    },
+    {
+      "name": "OLL 49",
+      "alg": "U2 r U' r2 U r2 U r2 U' r",
+      "group": "l shape"
+    },
+    {
+      "name": "OLL 50",
+      "alg": "r' U r2 U' r2 U' r2 U r'",
+      "group": "l shape"
+    },
+    {
+      "name": "OLL 51",
+      "alg": "f R U R' U' R U R' U' f'",
+      "group": "i shape"
+    },
+    {
+      "name": "OLL 52",
+      "alg": "F R U R' d R' U' R U' R'",
+      "group": "i shape"
+    },
+    {
+      "name": "OLL 53",
+      "alg": "r' U2 R U R' U' R U R' U r",
+      "group": "l shape"
+    },
+    {
+      "name": "OLL 54",
+      "alg": "r U2 R' U' R U R' U' R U' r'",
+      "group": "l shape"
+    },
+    {
+      "name": "OLL 55",
+      "alg": "R U2 R2 U' R U' R' U2 F R F'",
+      "group": "i shape"
+    },
+    {
+      "name": "OLL 56",
+      "alg": "r U r' U R U' R' U R U' R' r U' r'",
+      "group": "i shape"
+    },
+    {
+      "name": "OLL 57",
+      "alg": "R U R' U' M' U R U' r'",
+      "group": "corners oriented"
+    }
+  ],
+  "PLL": [
+    {
+      "name": "Aa perm",
+      "alg": "x R2 D2 R U R' D2 R U' R x'",
+      "group": "edge swap"
+    },
+    {
+      "name": "Ab perm",
+      "alg": "x R' U R' D2 R U' R' D2 R2 x'",
+      "group": "edge swap"
+    },
+    {
+      "name": "E perm",
+      "alg": "x' D R U R' D' R U' R' D R U' R' D' R U R' x",
+      "group": "edge swap"
+    },
+    {
+      "name": "F perm",
+      "alg": "R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Ga perm",
+      "alg": "R' U' R D' U R2 U R' U R U' R U' R2 D",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Gb perm",
+      "alg": "R2 U R' U R' U' R U' R2 D U' R' U R D'",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Gc perm",
+      "alg": "D' R U R' U' D R2 U' R U' R' U R' U R2",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Gd perm",
+      "alg": "R2 U' R U' R U R' U R2 D' U R U' R' D",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "H perm",
+      "alg": "M2 U M2 U2 M2 U M2",
+      "group": "epll"
+    },
+    {
+      "name": "Ja perm",
+      "alg": "L' R' U2 R U R' U2 L U' R",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Jb perm",
+      "alg": "R U R2 F' R U R U' R' F R U' R'",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Na perm",
+      "alg": "R U R' U2 R U R2 F' R U R U' R' F R U' R' U' R U' R'",
+      "group": "diagonal swap"
+    },
+    {
+      "name": "Nb perm",
+      "alg": "F r' F' r U r U' r2 D' F r U r' F' D r",
+      "group": "diagonal swap"
+    },
+    {
+      "name": "Ra perm",
+      "alg": "R U2 R D R' U R D' R' U' R' U R U R'",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Rb perm",
+      "alg": "R' U R U R' U' R' D' R U R' D R U2 R",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "T perm",
+      "alg": "R U R' U' R' F R2 U' R' U' R U R' F'",
+      "group": "adjacent swap"
+    },
+    {
+      "name": "Ua perm",
+      "alg": "M2 U' M' U2 M U' M2",
+      "group": "epll"
+    },
+    {
+      "name": "Ub perm",
+      "alg": "M2 U M' U2 M U M2",
+      "group": "epll"
+    },
+    {
+      "name": "V perm",
+      "alg": "D2 R' U R D' R2 U' R' U R' U R' D' R U2 R'",
+      "group": "diagonal swap"
+    },
+    {
+      "name": "Y perm",
+      "alg": "F R' F' R U R U' R' F R U' R' U R U R' F'",
+      "group": "diagonal swap"
+    },
+    {
+      "name": "Z perm",
+      "alg": "M U2 M2 U2 M U' M2 U' M2",
+      "group": "epll"
+    }
+  ],
+  "F2L": [
+    {
+      "name": "F2L 1",
+      "alg": "U R U' R'",
+      "group": "Free Pairs"
+    },
+    {
+      "name": "F2L 2",
+      "alg": "F R' F' R",
+      "group": "Free Pairs"
+    },
+    {
+      "name": "F2L 3",
+      "alg": "F' U' F",
+      "group": "Free Pairs"
+    },
+    {
+      "name": "F2L 4",
+      "alg": "R U R'",
+      "group": "Free Pairs"
+    },
+    {
+      "name": "F2L 5",
+      "alg": "U' R U R' U2 R U' R'",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 6",
+      "alg": "U' r U' R' U R U r'",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 7",
+      "alg": "U' R U2 R' U' R U2 R'",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 8",
+      "alg": "r' U2 R2 U R2 U r",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 9",
+      "alg": "U' R U' R' U F' U' F",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 10",
+      "alg": "U' R U R' U R U R'",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 11",
+      "alg": "U' R U2 R' U F' U' F",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 12",
+      "alg": "R U' R' U R U' R' U2 R U' R'",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 13",
+      "alg": "y' U R' U R U' R' U' R",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 14",
+      "alg": "U' R U' R' U R U R'",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 15",
+      "alg": "M U r U' r' U' M'",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 16",
+      "alg": "R U' R' U2 F' U' F",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 17",
+      "alg": "R U2 R' U' R U R'",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 18",
+      "alg": "y' R' U2 R U R' U' R",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 19",
+      "alg": "U R U2 R' U R U' R'",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 20",
+      "alg": "y' U' R' U2 R U' R' U R",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 21",
+      "alg": "U2 R U R' U R U' R'",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 22",
+      "alg": "r U' r' U2 r U r'",
+      "group": "Disconnected Pairs"
+    },
+    {
+      "name": "F2L 23",
+      "alg": "U R U' R' U' R U' R' U R U' R'",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 24",
+      "alg": "F U R U' R' F' R U' R'",
+      "group": "Connected Pairs"
+    },
+    {
+      "name": "F2L 25",
+      "alg": "U' R' F R F' R U R'",
+      "group": "Corner In Slot"
+    },
+    {
+      "name": "F2L 26",
+      "alg": "U R U' R' F R' F' R",
+      "group": "Corner In Slot"
+    },
+    {
+      "name": "F2L 27",
+      "alg": "R U' R' U R U' R'",
+      "group": "Corner In Slot"
+    },
+    {
+      "name": "F2L 28",
+      "alg": "R U R' U' F R' F' R",
+      "group": "Corner In Slot"
+    },
+    {
+      "name": "F2L 29",
+      "alg": "R' F R F' U R U' R'",
+      "group": "Corner In Slot"
+    },
+    {
+      "name": "F2L 30",
+      "alg": "R U R' U' R U R'",
+      "group": "Corner In Slot"
+    },
+    {
+      "name": "F2L 31",
+      "alg": "U' R' F R F' R U' R'",
+      "group": "Edge In Slot"
+    },
+    {
+      "name": "F2L 32",
+      "alg": "U R U' R' U R U' R' U R U' R'",
+      "group": "Edge In Slot"
+    },
+    {
+      "name": "F2L 33",
+      "alg": "U' R U' R' U2 R U' R'",
+      "group": "Edge In Slot"
+    },
+    {
+      "name": "F2L 34",
+      "alg": "U R U R' U2 R U R'",
+      "group": "Edge In Slot"
+    },
+    {
+      "name": "F2L 35",
+      "alg": "U' R U R' U F' U' F",
+      "group": "Edge In Slot"
+    },
+    {
+      "name": "F2L 36",
+      "alg": "U F' U' F U' R U R'",
+      "group": "Edge In Slot"
+    },
+    {
+      "name": "F2L 37",
+      "alg": "R2 U2 F R2 F' U2 R' U R'",
+      "group": "Pieces In Slot"
+    },
+    {
+      "name": "F2L 38",
+      "alg": "R U' R' U' R U R' U2 R U' R'",
+      "group": "Pieces In Slot"
+    },
+    {
+      "name": "F2L 39",
+      "alg": "R U' R' U R U2 R' U R U' R'",
+      "group": "Pieces In Slot"
+    },
+    {
+      "name": "F2L 40",
+      "alg": "r U' r' U2 r U r' R U R'",
+      "group": "Pieces In Slot"
+    },
+    {
+      "name": "F2L 41",
+      "alg": "R U' R' r U' r' U2 r U r'",
+      "group": "Pieces In Slot"
+    }
+  ],
+  "EOLL": [
+    {
+      "name": "Line",
+      "alg": "F R U R' U' F'",
+      "group": "Edges"
+    },
+    {
+      "name": "L-shape",
+      "alg": "f R U R' U' f'",
+      "group": "Edges"
+    },
+    {
+      "name": "Dot",
+      "alg": "F R U R' U' F' f R U R' U' f'",
+      "group": "Edges"
+    }
+  ]
+}

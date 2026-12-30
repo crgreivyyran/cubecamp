@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 244" color="#2363fb">
+  <title>CubeCamp</title>
+  <style>
+    .frame { stroke-width: 6 }
+    .wire { stroke-width: 1.6 }
+    .node { stroke-width: 11.5 }
+    .pin { stroke-width: 7 }
+    @media (max-width: 52px) {
+      .frame { stroke-width: 9 }
+      .wire { stroke-width: 3.5 }
+      .node { stroke-width: 13 }
+      .pin { stroke-width: 9 }
+    }
+    @media (max-width: 22px) {
+      .frame { stroke-width: 14 }
+      .wire { stroke-width: 5 }
+      .node { stroke-width: 15 }
+      .pin { stroke-width: 11 }
+    }
+  </style>
+  <g stroke="currentColor" fill="none">
+    <g id="side">
+      <path class="frame" d="M7 82 59.5 112V154L95.5 174.5V234L7 183Z"/>
+      <path class="wire" d="M7 82 59.5 154 7 183M59.5 154 95.5 234M9 66 66.5 99"/>
+      <path class="node" stroke-linecap="round" d="M7 82h0M59.5 154h0M7 183h0M95.5 234h0"/>
+      <path class="pin" stroke-linecap="round" d="M9 66h0M66.5 99h0"/>
+    </g>
+    <use href="#side" transform="translate(220 0) scale(-1 1)"/>
+    <path class="frame" d="M110 6.5 198.5 57 146 87 110 66 74 87 21.5 57Z"/>
+    <path class="wire" d="M110 6.5V66M21.5 57 110 66 198.5 57M110 177V239.5"/>
+    <path class="node" stroke-linecap="round" d="M110 6.5h0M21.5 57h0M110 66h0M198.5 57h0"/>
+    <path class="pin" stroke-linecap="round" d="M110 177h0M110 239.5h0"/>
+  </g>
+</svg>

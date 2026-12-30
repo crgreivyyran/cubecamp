@@ -1,0 +1,863 @@
+.timer {
+  text-align: center;
+}
+.timer p {
+  font-size: 18px;
+  font-weight: 600;
+  word-spacing: 4px;
+  padding: 0 5%;
+}
+.filters[inert] {
+  opacity: 0.6;
+}
+.clock {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  margin: 30px 0;
+  color: var(--blue);
+  padding: 35px 0;
+  background: #edf4ff;
+  border-radius: 16px;
+  touch-action: manipulation;
+}
+.clock:active {
+  transform: none;
+}
+.clock strong {
+  display: inline-flex;
+  font-size: clamp(44px, 12vw, 112px);
+  font-variant-numeric: tabular-nums lining-nums;
+  font-kerning: none;
+  letter-spacing: 0;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.clock .digit {
+  width: 0.72em;
+  text-align: center;
+}
+.clock .separator {
+  width: 0.34em;
+  text-align: center;
+}
+.clock.running {
+  color: #047755;
+  background: #ebfcf5;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.stats b {
+  font-size: 23px;
+}
+.timer + .panel .order {
+  gap: 22px;
+}
+.shopFilters {
+  flex-wrap: wrap;
+}
+.products,
+.solveLayout {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+}
+.products .panel,
+.solveLayout > .panel {
+  margin: 0;
+  min-width: 0;
+}
+.products article {
+  display: flex;
+  flex-direction: column;
+}
+.products img {
+  width: 100%;
+  height: 184px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+.products h3 {
+  font-size: 18px;
+  padding-bottom: 18px;
+  line-height: 1.4;
+  margin-bottom: auto;
+}
+.products a {
+  padding: 15px 0 0;
+  border-top: 1px solid var(--line);
+  margin-top: 10px;
+}
+.products a span {
+  margin-right: auto;
+}
+.products small {
+  color: #138361;
+  font-size: 13px;
+}
+.solveLayout {
+  grid-template-columns: 1.25fr 1fr;
+  align-items: start;
+}
+.palette {
+  display: flex;
+  gap: 5px;
+  justify-content: space-evenly;
+}
+.palette button {
+  flex-direction: column;
+  font-size: 13px;
+  gap: 4px;
+  color: var(--muted);
+}
+.palette span {
+  border: 1px solid #d5deeb;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: #111e33;
+}
+.palette .paint span {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.net {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin: 22px auto;
+  max-width: 480px;
+}
+.net > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #162236;
+  gap: 2px;
+  border-radius: 7px;
+  padding: 3px;
+}
+.net button {
+  border-radius: 4px;
+  aspect-ratio: 1;
+  min-width: 0;
+}
+.net button:disabled {
+  opacity: 1;
+  color: #15213b;
+}
+.net button:hover {
+  outline: 2px solid #0b2044;
+  z-index: 1;
+  transform: scale(1.12);
+}
+.preview .cube {
+  width: 135px;
+  margin: 24px auto;
+}
+.error {
+  color: #b62216;
+}
+.camera {
+  position: relative;
+  aspect-ratio: 1;
+  background: #111;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.camera video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mask {
+  position: absolute;
+  inset: 8%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  box-shadow: 0 0 0 80px #0006;
+}
+.mask div {
+  border: 1px solid white;
+}
+@media (max-width: 1100px) {
+  .bar {
+    height: 70px;
+  }
+  nav {
+    gap: 16px;
+  }
+  .user {
+    gap: 12px;
+  }
+  .workspace {
+    gap: 20px;
+    grid-template-columns: 1fr 33%;
+  }
+  .panel,
+  .tip {
+    padding: 20px;
+  }
+  .metrics {
+    gap: 13px;
+  }
+  .metrics b {
+    font-size: 16px;
+  }
+  .ring {
+    width: 76px;
+    height: 76px;
+  }
+  .ring b {
+    width: 60px;
+    height: 60px;
+    font-size: 19px;
+  }
+  .heroCopy {
+    padding: 34px;
+  }
+  .art {
+    right: 0;
+    width: 45%;
+  }
+  .art img {
+    height: auto;
+    width: 50%;
+  }
+  .hero .cube-motion {
+    width: 61%;
+    height: auto;
+  }
+  .streak span {
+    display: none;
+  }
+  .openLesson {
+    gap: 16px;
+    padding: 12px 16px;
+  }
+  .openLesson .cube {
+    width: 54px;
+  }
+  .step .tick,
+  .caseCount {
+    right: 40px;
+  }
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .case .fill {
+    gap: 10px;
+  }
+}
+@media (max-width: 900px) {
+  .wrap {
+    width: 92%;
+  }
+  .bar {
+    gap: 16px;
+  }
+  .logo {
+    font-size: 24px;
+    gap: 6px;
+  }
+  .logo img {
+    width: 30px;
+  }
+  nav a {
+    font-size: 14px;
+    gap: 6px;
+  }
+  nav a svg {
+    width: 17px;
+  }
+  .user {
+    gap: 10px;
+  }
+  .divide,
+  .user button:last-child > svg {
+    display: none;
+  }
+  .hero {
+    min-height: 248px;
+  }
+  .hero button {
+    padding: 0 15px;
+    font-size: 14px;
+  }
+  .heroCopy {
+    width: 64%;
+    padding: 26px;
+  }
+  .hero .filters {
+    gap: 8px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .art {
+    width: 40%;
+  }
+  .art img {
+    width: 65%;
+  }
+  .hero .cube-motion {
+    width: 80%;
+  }
+  .workspace {
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 16px;
+  }
+  .step {
+    gap: 11px;
+  }
+  .node {
+    width: 28px;
+    flex-basis: 28px;
+    height: 28px;
+  }
+  .step:not(:last-child):after {
+    left: 13px;
+  }
+  .step .tick,
+  .caseCount {
+    right: 29px;
+  }
+  .openLesson {
+    gap: 12px;
+    padding: 13px 10px;
+  }
+  .openLesson b {
+    font-size: 16px;
+  }
+  .openLesson .cube {
+    width: 48px;
+  }
+  .openLesson small {
+    font-size: 13px;
+  }
+  .openLesson span {
+    padding-right: 36px;
+  }
+  .panel,
+  .tip {
+    padding: 17px;
+  }
+  .metrics {
+    flex-direction: column;
+    text-align: center;
+  }
+  .tools button {
+    font-size: 14px;
+  }
+  .library .caseList,
+  .solveLayout {
+    grid-template-columns: 1fr;
+  }
+  .title {
+    padding: 26px 0 18px;
+  }
+  .art .accents {
+    width: 110%;
+  }
+  .solveLayout {
+    max-width: 650px;
+    margin: auto;
+  }
+}
+@media (max-width: 760px) {
+  .wrap {
+    width: 91%;
+  }
+  .bar {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 0;
+    padding: 13px 0 0;
+  }
+  .user {
+    gap: 17px;
+  }
+  .streak span,
+  .user button:last-child > svg {
+    display: block;
+  }
+  .logo {
+    font-size: 26px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    height: 60px;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  nav a {
+    font-size: 13px;
+  }
+  .title {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  h1 {
+    font-size: 29px;
+  }
+  .workspace {
+    display: flex;
+    flex-direction: column;
+    margin-top: 24px;
+  }
+  .path {
+    display: contents;
+  }
+  .subtitle {
+    order: 2;
+    margin: 5px 0 0;
+  }
+  .steps {
+    order: 3;
+  }
+  aside {
+    display: contents;
+  }
+  .tools,
+  .tip {
+    order: 4;
+  }
+  .panel + .panel,
+  .tip {
+    margin-top: 4px;
+  }
+  .progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    gap: 5px;
+    flex-wrap: wrap;
+    padding: 15px 18px;
+  }
+  .progress h3 {
+    font-size: 17px;
+  }
+  .progress .row svg,
+  .metrics small {
+    display: none;
+  }
+  .metrics {
+    flex-direction: row-reverse;
+    gap: 10px;
+    margin: 0;
+  }
+  .metrics b {
+    font-size: 14px;
+  }
+  .metrics .ring {
+    height: 42px;
+    width: 42px;
+  }
+  .ring b {
+    height: 32px;
+    width: 32px;
+    font-size: 12px;
+  }
+  .segments {
+    width: 100%;
+    margin-top: 4px;
+  }
+  .heroCopy {
+    padding: 22px;
+  }
+  .hero h2 {
+    font-size: 34px;
+  }
+  .hero button {
+    padding: 0 12px;
+    gap: 6px;
+  }
+  .hero .filters {
+    width: max-content;
+  }
+  .art {
+    top: -15px;
+  }
+  .hero {
+    min-height: 240px;
+  }
+  .hero h2,
+  .hero p {
+    max-width: 95%;
+  }
+  .openLesson {
+    padding: 13px 16px;
+  }
+  .step .tick,
+  .caseCount {
+    right: 38px;
+  }
+  .step article {
+    border-radius: 15px;
+  }
+  .stack {
+    align-items: start;
+    flex-direction: column;
+  }
+  .products {
+    gap: 12px;
+  }
+  .products .panel {
+    padding: 14px;
+  }
+  .products a {
+    font-size: 13px;
+  }
+  .products img {
+    height: 140px;
+  }
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .title .btn {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .timer + .panel {
+    margin-top: 16px;
+  }
+}
+@media (max-width: 570px) {
+  nav a {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+  }
+  nav {
+    height: 64px;
+    margin-top: 5px;
+  }
+  nav svg,
+  nav a svg {
+    height: 20px;
+    width: 20px;
+  }
+  .avatar {
+    width: 34px;
+    height: 34px;
+  }
+  .user .streak {
+    font-size: 13px;
+  }
+  .title {
+    padding: 22px 0 16px;
+    gap: 14px;
+  }
+  .title > .filters {
+    width: 100%;
+    gap: 10px;
+  }
+  .title .select {
+    flex: 1;
+  }
+  .select {
+    font-size: 14px;
+    gap: 7px;
+    padding: 0 10px;
+    min-height: 44px;
+  }
+  .select svg:last-of-type {
+    margin-left: auto;
+  }
+  .hero {
+    border-radius: 19px;
+    display: block;
+  }
+  .heroCopy {
+    width: 100%;
+    padding: 22px 19px;
+  }
+  .hero {
+    min-height: 0;
+  }
+  .art img {
+    max-height: 79%;
+    object-fit: contain;
+  }
+  .hero h2 {
+    font-size: clamp(27px, 7.5vw, 36px);
+    width: 56%;
+    line-height: 1.12;
+    margin-top: 16px;
+  }
+  .hero p {
+    font-size: 14px;
+    width: 58%;
+  }
+  .meta {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .art {
+    right: 0;
+    width: 42%;
+    height: 75%;
+    top: 0;
+  }
+  .art img {
+    width: 79%;
+  }
+  .hero .cube-motion {
+    width: 100%;
+    max-height: 96%;
+  }
+  .art:before {
+    bottom: 14%;
+  }
+  .art .accents {
+    width: 119%;
+    right: -11%;
+    mask-image: linear-gradient(90deg, transparent, #000 22%);
+  }
+  .hero .filters {
+    width: 100%;
+    margin-top: 21px;
+  }
+  .hero button {
+    padding: 0 6px;
+    flex: 1;
+    font-size: 13px;
+    gap: 6px;
+    min-height: 44px;
+    height: 44px;
+  }
+  .hero button svg {
+    width: 16px;
+  }
+  .workspace {
+    margin-top: 14px;
+    gap: 14px;
+  }
+  .subtitle h2,
+  h2 {
+    font-size: 22px;
+  }
+  .switch .icon {
+    width: 44px;
+    height: 44px;
+  }
+  .subtitle {
+    height: auto;
+  }
+  .icon {
+    width: 44px;
+    height: 44px;
+  }
+  .controls .icon {
+    width: 40px;
+  }
+  .moves button {
+    min-width: 42px;
+    min-height: 44px;
+  }
+  .openLesson {
+    gap: 10px;
+    padding: 12px 9px;
+    min-height: 96px;
+  }
+  .openLesson .cube {
+    width: 43px;
+  }
+  .openLesson span {
+    padding-right: 34px;
+  }
+  .openLesson small {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+  .openLesson b {
+    font-size: 15px;
+  }
+  .openLesson > svg:last-child {
+    width: 16px;
+  }
+  .step {
+    gap: 9px;
+    min-width: 0;
+  }
+  .steps {
+    gap: 11px;
+  }
+  .step .tick,
+  .caseCount {
+    right: 21px;
+  }
+  .caseCount {
+    font-size: 12px;
+    right: 25px;
+  }
+  .node {
+    font-size: 13px;
+    width: 25px;
+    height: 25px;
+    flex-basis: 25px;
+  }
+  .step:not(:last-child):after {
+    left: 12px;
+  }
+  .grid .openLesson {
+    padding: 15px;
+  }
+  .grid .tick,
+  .grid .caseCount {
+    right: 6px;
+  }
+  .products {
+    grid-template-columns: 1fr;
+  }
+  .products .panel {
+    padding: 22px;
+  }
+  .products a {
+    font-size: 15px;
+  }
+  .products img {
+    height: 180px;
+  }
+  .shopFilters {
+    gap: 8px;
+  }
+  .tabs button {
+    font-size: 14px;
+    padding: 11px;
+  }
+  .tabs {
+    width: 100%;
+  }
+  .dialogInner {
+    padding: 0 16px 20px;
+  }
+  .dialogTop {
+    padding: 14px 0 12px;
+  }
+  .case .fill {
+    gap: 7px;
+  }
+  .case {
+    gap: 3px;
+  }
+  .casepic {
+    width: 44px;
+  }
+  .case b,
+  .case .fill small {
+    font-size: 13px;
+  }
+  .row {
+    gap: 8px;
+  }
+  .row .btn,
+  .row .primary {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .mask div {
+    min-width: 0;
+  }
+  .net {
+    gap: 3px;
+  }
+  .net > div {
+    gap: 1px;
+    padding: 2px;
+  }
+  .net button {
+    font-size: 12px;
+  }
+  .palette span {
+    width: 33px;
+    height: 33px;
+  }
+  .timer p {
+    font-size: 15px;
+    padding: 0;
+  }
+  .step .openLesson:has(+ .caseCount) span {
+    padding-right: 50px;
+  }
+  .grid .step .openLesson:has(+ .caseCount) span {
+    padding-right: 0;
+  }
+}
+@media (max-width: 424px) {
+  .user {
+    gap: 9px;
+  }
+  .user .streak span {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  .hero .filters button svg {
+    display: none;
+  }
+  .heroCopy {
+    padding: 20px 14px;
+  }
+  .hero p {
+    font-size: 13px;
+  }
+  .select {
+    font-size: 13px;
+    padding: 0 7px;
+  }
+  .select svg:first-child {
+    width: 15px;
+  }
+  .progress {
+    padding: 13px;
+  }
+  .progress h3 {
+    font-size: 15px;
+  }
+  .metrics b {
+    font-size: 12px;
+  }
+  .metrics {
+    gap: 6px;
+  }
+  .openLesson small {
+    display: none;
+  }
+  .openLesson {
+    min-height: 78px;
+  }
+  .tabs button {
+    padding: 10px 7px;
+    font-size: 13px;
+  }
+  .filters {
+    gap: 6px;
+  }
+  .row .btn {
+    font-size: 12px;
+    padding: 0 7px;
+  }
+  .title h1 {
+    font-size: 25px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .cube-motion {
+    display: none;
+  }
+  .art .still {
+    display: block;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

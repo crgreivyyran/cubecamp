@@ -1,0 +1,269 @@
+{
+  "updated": "2026-12-17",
+  "products": [
+    {
+      "size": "2x2",
+      "brand": "YJ",
+      "title": "YJ MGC 2x2 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/yj-mgc-2x2-magnetic-stickerless.jpg?v=1765325908",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/yj-mgc-2x2-magnetic",
+          "price": 11.95,
+          "stock": true
+        },
+        {
+          "url": "https://www.thecubicle.com/products/yj-mgc-2x2",
+          "price": 11.99,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "2x2",
+      "brand": "MoYu",
+      "title": "MoYu MeiLong 2x2 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/moyu-meilong-2x2-magnetic-stickerless.jpg?v=1771619374",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/moyu-meilong-2x2-magnetic",
+          "price": 7.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "2x2",
+      "brand": "QiYi",
+      "title": "QiYi Warrior 2x2 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/qiyi-warrior-2x2-magnetic-stickerless.jpg?v=1771619470",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/qiyi-warrior-2x2-magnetic",
+          "price": 6.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "3x3",
+      "brand": "MoYu",
+      "title": "MoYu RS3 M 2020 3x3 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/moyu-rs3-m-2020-3x3-magnetic-stickerless.jpg?v=1771619484",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/moyu-rs3-m-2020-3x3-magnetic",
+          "price": 8.95,
+          "stock": true
+        },
+        {
+          "url": "https://www.thecubicle.com/products/moyu-rs3-m-2020",
+          "price": 8.99,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "3x3",
+      "brand": "GAN",
+      "title": "GAN 356 3x3 Lite (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/gan-356-3x3-lite-magnetic-stickerless.jpg?v=1771619405",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/gan-356-3x3-lite-magnetic",
+          "price": 26.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "3x3",
+      "brand": "MoYu",
+      "title": "MoYu RS3 M 3x3 V5 (Magnetic, MagLev, Ball-Core, UV Coated) + Robot Box",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/MoYu-RS3-M-3x3-V5-Magnetic-MagLev-Ball-Core-UV-Coated-Robot-Box.jpg?v=1771619474",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/moyu-rs3-m-3x3-v5-magnetic-maglev-ball-core-uv-coated-robot-box",
+          "price": 24.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "3x3",
+      "brand": "GAN",
+      "title": "GAN 356 i Carry E 3x3 V2 (Magnetic) - Bluetooth Smart Cube",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/gan-356-i-carry-e-3x3-v2-magnetic-bluetooth-smart-cube-stickerless.jpg?v=1771619388",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/gan-356-i-carry-e-3x3-magnetic-bluetooth-smart-cube",
+          "price": 29.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "4x4",
+      "brand": "YJ",
+      "title": "YJ MGC 4x4 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/yj-mgc-4x4-magnetic-stickerless.jpg?v=1765412310",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/yj-mgc-4x4-magnetic",
+          "price": 19.95,
+          "stock": true
+        },
+        {
+          "url": "https://www.thecubicle.com/products/yj-mgc-4x4",
+          "price": 19.99,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "4x4",
+      "brand": "MoYu",
+      "title": "MoYu MeiLong 4x4 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/moyu-meilong-4x4-magnetic-stickerless.jpg?v=1771619482",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/moyu-meilong-4x4-magnetic",
+          "price": 11.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "4x4",
+      "brand": "QiYi",
+      "title": "QiYi Warrior 4x4 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/qiyi-warrior-4x4-magnetic-stickerless.jpg?v=1771619313",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/qiyi-warrior-4x4-magnetic",
+          "price": 10.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "5x5",
+      "brand": "YJ",
+      "title": "YJ MGC 5x5 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/yj-mgc-5x5-magnetic-stickerless.jpg?v=1765326002",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/yj-mgc-5x5-magnetic",
+          "price": 22.95,
+          "stock": true
+        },
+        {
+          "url": "https://www.thecubicle.com/products/yj-mgc-5x5",
+          "price": 22.99,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "5x5",
+      "brand": "MoYu",
+      "title": "MoYu MeiLong 5x5 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/moyu-meilong-5x5-magnetic-stickerless.jpg?v=1771619518",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/moyu-meilong-5x5-magnetic",
+          "price": 12.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "5x5",
+      "brand": "QiYi",
+      "title": "QiYi Warrior 5x5 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/qiyi-warrior-5x5-magnetic_9aff26bc.jpg?v=1776528870",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/qiyi-warrior-5x5-magnetic",
+          "price": 11.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "6x6",
+      "brand": "YJ",
+      "title": "YJ MGC 6x6 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/yj-mgc-6x6-magnetic-stickerless.jpg?v=1765325988",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/yj-mgc-6x6-magnetic",
+          "price": 25.95,
+          "stock": true
+        },
+        {
+          "url": "https://www.thecubicle.com/products/yj-mgc-6x6",
+          "price": 25.99,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "6x6",
+      "brand": "MoYu",
+      "title": "MoYu MeiLong 6x6 V2 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/MoYu-MeiLong-6x6-V2-Magnetic.jpg?v=1771619391",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/moyu-meilong-6x6-v2-magnetic",
+          "price": 17.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "6x6",
+      "brand": "QiYi",
+      "title": "QiYi Warrior 6x6",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/qiyi-warrior_3fc252e8.jpg?v=1771619431",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/qiyi-warrior-6x6",
+          "price": 11.95,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "7x7",
+      "brand": "YJ",
+      "title": "YJ MGC 7x7 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/yj-mgc-7x7-magnetic-stickerless.jpg?v=1765326058",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/yj-mgc-7x7-magnetic",
+          "price": 35.95,
+          "stock": true
+        },
+        {
+          "url": "https://www.thecubicle.com/products/yj-mgc-7x7",
+          "price": 35.99,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "size": "7x7",
+      "brand": "MoYu",
+      "title": "MoYu MeiLong 7x7 V2 (Magnetic)",
+      "image": "https://cdn.shopify.com/s/files/1/0978/8602/files/MoYu-MeiLong-7x7-V2-Magnetic.jpg?v=1771619343",
+      "offers": [
+        {
+          "url": "https://speedcubeshop.com/products/moyu-meilong-7x7-v2-magnetic",
+          "price": 19.95,
+          "stock": true
+        }
+      ]
+    }
+  ]
+}
